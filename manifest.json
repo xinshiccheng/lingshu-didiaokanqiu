@@ -1,0 +1,27 @@
+{
+  "plugins": [
+    {
+      "id": "didiaokanqiu",
+      "name": "低调看球",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-23",
+      "author": "lingshu-user",
+      "description": "低调看球直播导航：按日期汇总 NBA、足球等赛事，提供开赛时间、直播状态与多条第三方直播信号入口。",
+      "sourceUrl": "http://www.didiaokanqiu.net/",
+      "categories": [
+        "video"
+      ],
+      "tags": [
+        "体育",
+        "NBA",
+        "足球",
+        "直播"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0"
+    }
+  ]
+}
